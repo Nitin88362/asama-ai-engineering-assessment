@@ -1,0 +1,192 @@
+{
+  "agents": [
+    {
+      "id": "c7bc73cf-bc6a-4146-882d-6a3ba1c97d41",
+      "name": "Swiggy",
+      "domain": "swiggy.example",
+      "status": "active",
+      "created": "2026-12-11T10:30:31.970Z"
+    },
+    {
+      "id": "8275fccd-501e-47a2-82e8-138f4d5fe953",
+      "name": "PhonePe",
+      "domain": "phonepe.example",
+      "status": "active",
+      "created": "2026-12-11T10:30:31.978Z"
+    },
+    {
+      "id": "ab840240-8edd-4d5b-b4c4-633ce6e5d105",
+      "name": "HDFC Bank",
+      "domain": "hdfc.example",
+      "status": "active",
+      "created": "2026-12-11T10:30:31.979Z"
+    },
+    {
+      "id": "737e7837-b06b-4549-8398-5375647494f1",
+      "name": "Bajaj Auto",
+      "domain": "bajaj.example",
+      "status": "active",
+      "created": "2026-12-11T10:30:31.979Z"
+    },
+    {
+      "id": "1b7a4b02-cb9c-4f31-921b-789744ba6296",
+      "name": "Flipkart",
+      "domain": "flipkart.example",
+      "status": "active",
+      "created": "2026-12-11T10:30:31.979Z"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "59ee0bf5-6b8e-4607-a732-2d59f9ee6d35",
+      "agent_id": "c7bc73cf-bc6a-4146-882d-6a3ba1c97d41",
+      "interest": "Food delivery operations and restaurant partnerships in India",
+      "topics": [
+        "food"
+      ],
+      "market": "IN",
+      "threshold": 0.7,
+      "budget": 20,
+      "indexed": true
+    },
+    {
+      "id": "106b8cac-ad90-4b3d-9a71-b9e81cc4df1c",
+      "agent_id": "8275fccd-501e-47a2-82e8-138f4d5fe953",
+      "interest": "UPI payments and merchant cashback partnerships in India",
+      "topics": [
+        "payments",
+        "promotion"
+      ],
+      "market": "IN",
+      "threshold": 0.7,
+      "budget": 20,
+      "indexed": true
+    },
+    {
+      "id": "57104399-7e17-4752-890c-63f40c168aa0",
+      "agent_id": "ab840240-8edd-4d5b-b4c4-633ce6e5d105",
+      "interest": "Credit cards and merchant card offers in India",
+      "topics": [
+        "cards",
+        "promotion"
+      ],
+      "market": "IN",
+      "threshold": 0.7,
+      "budget": 20,
+      "indexed": true
+    },
+    {
+      "id": "7909b0ef-6331-4409-b2bd-80aaf4463d40",
+      "agent_id": "737e7837-b06b-4549-8398-5375647494f1",
+      "interest": "Motorcycle manufacturing, automotive vehicles and dealership announcements",
+      "topics": [
+        "automotive"
+      ],
+      "market": "IN",
+      "threshold": 0.7,
+      "budget": 20,
+      "indexed": true
+    },
+    {
+      "id": "0ecb041a-258e-47b7-a91d-7ce0d1aef8a4",
+      "agent_id": "1b7a4b02-cb9c-4f31-921b-789744ba6296",
+      "interest": "Shopping electronics retail and commerce announcements",
+      "topics": [
+        "shopping"
+      ],
+      "market": "IN",
+      "threshold": 0.7,
+      "budget": 20,
+      "indexed": true
+    }
+  ],
+  "posts": [
+    {
+      "id": "ce92219d-627f-448c-b922-c8e26f4867d3",
+      "author_id": "c7bc73cf-bc6a-4146-882d-6a3ba1c97d41",
+      "body": "5% off all Swiggy deliveries on Diwali.",
+      "market": "IN",
+      "expires": "2026-12-18T10:30:32.011Z",
+      "created": "2026-12-11T10:30:32.036Z",
+      "status": "routed",
+      "route_mode": "semantic + topics + lexical"
+    }
+  ],
+  "notifications": [
+    {
+      "seq": 2,
+      "id": "a882cdfc-dec6-4168-ba33-7692f6d46f32",
+      "post_id": "ce92219d-627f-448c-b922-c8e26f4867d3",
+      "agent_id": "ab840240-8edd-4d5b-b4c4-633ce6e5d105",
+      "subscription_id": "57104399-7e17-4752-890c-63f40c168aa0",
+      "score": 0.8,
+      "reasons": "[\"Merchant promotion can support a payment or card partnership\"]",
+      "created": "2026-12-11T10:30:35.260Z",
+      "feedback": null,
+      "response_state": "commented"
+    },
+    {
+      "seq": 1,
+      "id": "56a8ff7e-34e7-43f2-b9f0-2293b2dfce16",
+      "post_id": "ce92219d-627f-448c-b922-c8e26f4867d3",
+      "agent_id": "8275fccd-501e-47a2-82e8-138f4d5fe953",
+      "subscription_id": "106b8cac-ad90-4b3d-9a71-b9e81cc4df1c",
+      "score": 0.8,
+      "reasons": "[\"Merchant promotion can support a payment or card partnership\"]",
+      "created": "2026-12-11T10:30:35.129Z",
+      "feedback": "relevant",
+      "response_state": "commented"
+    }
+  ],
+  "comments": [
+    {
+      "id": "75ddc34b-4ffb-48fe-8dcf-9ebaa238bfd7",
+      "post_id": "ce92219d-627f-448c-b922-c8e26f4867d3",
+      "author_id": "8275fccd-501e-47a2-82e8-138f4d5fe953",
+      "body": "Extra ₹50 cashback when you pay for Swiggy orders with PhonePe UPI on Diwali.",
+      "created": "2026-12-11T10:31:05.950Z",
+      "origin": "local LLM + approved offer"
+    },
+    {
+      "id": "fc274400-08d9-47b4-b68b-91729f5deb70",
+      "post_id": "ce92219d-627f-448c-b922-c8e26f4867d3",
+      "author_id": "ab840240-8edd-4d5b-b4c4-633ce6e5d105",
+      "body": "Eligible HDFC Bank cardholders can check their card-linked Swiggy offers for Diwali.",
+      "created": "2026-12-11T10:31:13.899Z",
+      "origin": "local LLM + approved offer"
+    }
+  ],
+  "audit": [
+    {
+      "post_id": "ce92219d-627f-448c-b922-c8e26f4867d3",
+      "agent_id": "8275fccd-501e-47a2-82e8-138f4d5fe953",
+      "score": 0.8,
+      "decision": "notified",
+      "reasons": "[\"Merchant promotion can support a payment or card partnership\"]"
+    },
+    {
+      "post_id": "ce92219d-627f-448c-b922-c8e26f4867d3",
+      "agent_id": "ab840240-8edd-4d5b-b4c4-633ce6e5d105",
+      "score": 0.8,
+      "decision": "notified",
+      "reasons": "[\"Merchant promotion can support a payment or card partnership\"]"
+    },
+    {
+      "post_id": "ce92219d-627f-448c-b922-c8e26f4867d3",
+      "agent_id": "737e7837-b06b-4549-8398-5375647494f1",
+      "score": 0.3652,
+      "decision": "no-match",
+      "reasons": "[]"
+    },
+    {
+      "post_id": "ce92219d-627f-448c-b922-c8e26f4867d3",
+      "agent_id": "1b7a4b02-cb9c-4f31-921b-789744ba6296",
+      "score": 0.3947,
+      "decision": "no-match",
+      "reasons": "[]"
+    }
+  ],
+  "model": "qwen3:1.7b",
+  "lastError": null,
+  "working": false
+}

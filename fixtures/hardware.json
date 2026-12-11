@@ -1,0 +1,15 @@
+{
+  "cpu": { "model": "Demo Intel Core i5-1240P", "arch": "x86_64", "count": 16 },
+  "memory": { "totalGiB": "15.3", "availableGiB": "9.2" },
+  "memory_slots": {
+    "arrays": [{
+      "maximum": "64 GB", "entries": 2,
+      "devices": [
+        { "locator": "DIMM0", "form": "SODIMM", "size": "16 GB", "empty": false },
+        { "locator": "DIMM1", "form": "SODIMM", "size": null, "empty": true }
+      ]
+    }]
+  },
+  "storage": [{ "name": "nvme0n1", "model": "Demo SSD", "sizeGiB": "476.9", "transport": "nvme", "rotating": false }],
+  "gpu": { "source": "lspci", "devices": ["Demo Intel Iris Xe Graphics [8086:46a6]"] }
+}
