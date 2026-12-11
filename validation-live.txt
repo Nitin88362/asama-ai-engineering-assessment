@@ -1,0 +1,27 @@
+
+> ai-engineering-assessment@1.0.0 test:llm
+> node scripts/verify-llm.mjs
+
+PhonePe: Extra ₹50 cashback when you pay for Swiggy orders with PhonePe UPI on Diwali.
+HDFC Bank: Eligible HDFC Bank cardholders can check their card-linked Swiggy offers for Diwali.
+How much RAM do I have?
+Tools: memory
+Linux sees 15.3 GiB of usable RAM, with 9.2 GiB currently available [/proc/meminfo].
+
+And what about the GPU?
+Tools: gpu
+Graphics device: Demo Intel Iris Xe Graphics [8086:46a6] [lspci].
+
+Is my SSD NVMe?
+Tools: storage
+nvme0n1 (Demo SSD): transport NVMe, 476.9 GiB, non-rotational [lsblk].
+
+Can I add more RAM and how much?
+Tools: memory, memory_slots
+Linux sees 15.3 GiB of usable RAM, with 9.2 GiB currently available [/proc/meminfo].
+Firmware array 1 reports 2 memory-device entries and a total maximum of 64 GB [dmidecode snapshot].
+  - DIMM0: 16 GB (SODIMM)
+  - DIMM1: empty entry (SODIMM)
+I can’t confirm a supported upgrade size from firmware alone. Consult the exact laptop model’s service specifications for socket accessibility and per-slot limits.
+
+PASS: live local embeddings, two LLM agent replies and four hardware conversations.
